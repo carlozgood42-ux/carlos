@@ -8,10 +8,10 @@ function agregarTarea() {
   const texto = input.value.trim();
 
   if (texto === "") {
-    alert("Escribe una tarea");
+    alert("vamos a hacer cambios aqui");
     return;
   }
-
+  alert("vamos a hacer cambios aqui");
   const li = document.createElement("li");
   li.textContent = texto;
 
