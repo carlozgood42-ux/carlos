@@ -1,4 +1,4 @@
-const btn = document.getElementById("btnAgregar");
+document.getElementById("btnAgregar");
 const lista = document.getElementById("lista");
 
 btn.addEventListener("click", agregarTarea);
